@@ -8,5 +8,5 @@ $ cd timer-in-go
 $ cd timer
 $ cd src
 $ go run timer.go
-# if you want to compile this to .exe run go build timer.go
+#if you want to compile this to .exe run go build timer.go
 ```
