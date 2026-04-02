@@ -1,7 +1,7 @@
 # timer-in-go
 my timer in go 
 
-this timer is unfinished, and have only seconds
+this timer is finished!!!!!!!!!!!!
 
 # windows quick start:
 ```console
